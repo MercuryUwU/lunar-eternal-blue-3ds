@@ -19,7 +19,7 @@ It reads your own disc from the SD card. **No game data and no BIOS is in this r
 
 ## Install
 
-1. Download the zip from **Releases**. Install `LunarEternalBlue.cia` with FBI, or copy `LunarEternalBlue.3dsx` to
+1. **[Download LunarEternalBlue-3DS-v1.0.zip](https://github.com/MercuryUwU/lunar-eternal-blue-3ds/releases/download/v1.0/LunarEternalBlue-3DS-v1.0.zip)** and unzip it. Install `LunarEternalBlue.cia` with FBI, or copy `LunarEternalBlue.3dsx` to
    `/3ds/LunarEternalBlue/` for the Homebrew Launcher.
 2. Copy the `.cue` and all `.bin` files of your own disc (US version, unpacked, about 560 MB) to `/3ds/LunarEternalBlue/`
    on the SD card.
