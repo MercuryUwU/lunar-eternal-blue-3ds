@@ -1,0 +1,166 @@
+# The story of Lunar: Eternal Blue as steps, for the "NEXT" guide. Own words; make.py turns this into ../guide_data.c.
+# flag that ends the step (hex; + = part of a group that can be done in any order) | goals: map/P or Z and number of the zone, or only the map | what | where
+# The step shown is the first open one after the last finished one (without +).
+5 | 0D00/Z4 0D01/Z2 | Leave the ruins | Follow the path down
+6 | 0302 | Go home to Grandpa | In the desert, near the ruins
+7 | 0302/P5 | Talk to Grandpa Gwyn | In the big room at home
+8 | 0302/P8 | Talk to Grandpa Gwyn | In the big room at home
+9 | 0304/P3 | Go to the lookout | Up the stairs at home
+A | 0305/P11 | Open Grandpa's chest | Down in the cellar at home
+B | 0302/P5 | Get the jewel from Gwyn | In the big room at home
+D | 0500/Z4 | Go to the Blue Spire | North, over the bridge
+E | 0500/P5 | Put the jewel in the door | At the Blue Spire
+10 | 0602 | Climb to the 7th floor | Inside the Blue Spire
+11 | 0602/P6 0603/Z1 | Find the way to the top | The great device on floor 7
+13 | 0600/Z2 | Return to the garden | Together with Lucia
+14 | 0600/P4 | Help Lucia | In the garden of the Spire
+16 | 4300/Z4 | Leave the Blue Spire | Lucia needs help, go home
+18 | 0302 0303 | Bring Lucia home | South of the Blue Spire
+1A | 0302/P7 | Talk to Lucia | In the bedroom at home
+1C | 0000 | Leave home | Out into the desert
+1D | 0100/P20=5008 | Ask for Ronfar in Larpa | A village across the desert
+20 | 0102/P9 | Find Ronfar in the tavern | Give up the dice, talk again
+22 | 0100/P33 | Go to Ronfar's house | On the left side of Larpa
+25 | 0104/P3=4005 | Talk to Ronfar | In his house in Larpa
+26 | 0104/P13=4004 | Talk to Lucia | In bed at Ronfar's house
+27 | 0104/P3=4005 | Talk to Ronfar again | In his house in Larpa
+28 | 0204/Z9 | Take Lucia to the sanctuary | Through the secret passage
+29 | 0104 | Rest at Ronfar's house | In Larpa
+2A | 0109/P1 | Ask the mayor about Lucia | In Larpa, he wants 500 silver
+2C | 0100/P31 | Look for Lucia | Outside in Larpa
+2D | 0100/Z34 | Leave Larpa for Dalton | Lucia went ahead alone
+2E | 0E02 0B00 0E00 | Go to Dalton | The harbor town
+2F | 0F03/Z2 | Save Lucia on the Destiny | Deep inside Leo's ship
+30 | 0F03/Z10 | Get to Lucia | On the lowest deck
+31 | 0F03/P13 | Free Lucia | On the lowest deck
+34 | 0F03/Z12 | Escape from the ship | Then go north from Dalton
+35 | 1100/Z4 | Go to the Illusion Woods | North of Dalton
+36 | 1100 | Go into the hidden path | In the Illusion Woods
+37 | 1200/P22 2000/P22 | Visit the carnival camp | In the Illusion Woods
+38 | 1200/P8 1201/P8 2000/P8 | Look at the big tree | In the clearing
+39 | 1200/P22 2000/P22 | Tell Jean at the camp | Back in the clearing
+3A | 110E/Z5 | Search under the woods | Down inside the big tree
+3B | 1206 | Beat the plant monster | At the very bottom
+3C | 1200 1201 1202 2000 | Return to the carnival camp | Up in the clearing
+20B | 1002/P8 | Talk to the hooded man | In Takkar's bar
+3D | 1000/P12 | Go to Takkar | The village after the woods
+3F | 1521/P5 | Go to the haunted manor | The girl waits at the door
+41 | 3000 1500 | Go through the manor | Up to the attic
+42 | 0401 040E | Go to Nota | A village after the manor
+46 | 1F01/P4 1F09/P4 | Go to the carnival | North of Nota
+47 | 1F01/Z11 1F09/Z11 | Look for Lucia | At the carnival
+48 | 2501 | Move on from the carnival | Leo is on your heels
+49 | 2501/Z1 | Look for a way out | On top of the Mystic Ruins
+4A | 1600/Z2 | Go down the Mystic Ruins | Start from the top
+4B | 1601/Z16 | Open the sealed door | In the Mystic Ruins
+4C | 0C00/Z25 | Cross the Madoria Plains | Out of the Mystic Ruins
+4D | 1E02/P2 | Talk to Zulan's mayor | Upstairs in his house
+4E | 1C04/Z0 | Go to the snow cave | Above Zulan village
+414+ | 1C04/P1 | Find your friends | In the snow after the avalanche
+415+ | 1C04/P2 | Find your friends | In the snow after the avalanche
+416+ | 1C04/P3 | Find your friends | In the snow after the avalanche
+50 | 1C04/Z4 | Leave the ice cave | With all of your friends
+51 | 1D0C/P4 1D0D/P4 | Talk to Master Lunn | In his dojo in Meribia
+52 | 1A05 | Go to Taben's Peak | Look for a way to Vane
+53 | 1A00/Z2 | Follow the children | Inside Taben's Peak
+54 | 1A04/P1 | Meet the leader | Inside Taben's Peak
+56 | 2104/Z20 | Search Meribia's sewers | The cult hides down there
+57 | 1A01 | Return to Taben's Peak | To the very top
+58 | 1A03/Z3 | Look for Lucia | In the children's room
+59 | 1A02 | Find Lucia at the spring | Inside Taben's Peak
+5A | 1A01/Z14 | Talk to the leader | On top of Taben's Peak
+5B | 0A00/Z31 4400/Z31 | Go to Vane | The road is open now
+5C | 1800 | Use the transfer spring | East of Vane
+5D | 1804 | Cross the Cave of Trial | It leads into Vane
+5E | 0A00/Z33 4400/Z33 | Go to the Magic Guild | In the middle of Vane
+5F | 0A01/Z10 4F00/Z10 | Meet Lemina's mother | In the Magic Guild
+1FD | 0A01/P9 4F00/P9 | Talk to Lemina's mother | In the Guild
+60 | 0A01/P8 4F00/P8 | Talk to Borgan | Next to Lemina's mother
+61 | 0A02 4F01 | Go up to the roof | Top of the Magic Guild
+62 | 0A02/P5 4F01/P5 | Talk to Lemina | On the roof of the Guild
+20E | 1B02/P2 | Talk to the couple in Azado | The second house, about the gate
+63 | 1B08/Z13 | Go to the shrine of Azado | A town past Vane
+65 | 2601/Z1 | Climb the Azado tower | Through the shrine
+66 | 2601/P4 | Talk to Leo | At the top of the tower
+67 | 260C/Z7 | Go back down the tower | To the first floor
+68 | 0F02 | Look around the ship | On board the Destiny
+69 | 0F01/P6 | Talk to the sailor | Below deck, let Ruby go
+6A | 3300 3101 | Go up on deck | You sail to Pentagulia
+6B | 3101/Z2 3102/Z2 | Go into the city | At the dock of Pentagulia
+70 | 3200/P5 | Go to the great shrine | In the middle of Pentagulia
+71 | 3705/P1 | Climb the White Tower | You start at the bottom
+74 | 3805/P3 3905/P3 3A05/P3 | Free your friends | In the other three towers
+75 | 3804 3904 3A04 | Leave the tower | Go back down
+76 | 3706/P0 | Find the secret exit | Under Pentagulia
+78 | 3201/Z3 | Go up in the shrine | In the great shrine, 2F
+79 | 3201/P6 | Talk to Lucia | In the great shrine, 2F
+7A | 3202/Z1 | Go to the balcony | On the second floor
+7B | 2400 4700 | Jump after Lucia | From the balcony
+7D | 2400/Z3 4700/Z3 | Enter the Goddess Tower | The fifth tower
+7F | 1A04/P1 | Talk to the leader | Inside Taben's Peak
+80+ | 1A04/P2 | Talk to your friends | All three at Taben's Peak
+81+ | 1A04/P3 | Talk to your friends | All three at Taben's Peak
+82+ | 1A04/P4 | Talk to your friends | All three at Taben's Peak
+85 | 0F00/P9 | Board the Destiny, find Leo | It waits by the mountain
+87 | 2B06/Z4 | Go to White Dragon Cave | Go down to the bottom
+88 | 2B00/Z2 | Enter the dragon's lair | Bottom of the cave
+89 | 2B00/P4 | Wake the White Dragon | Bottom of the cave
+8A | 0801/P2 | Visit the dojo in Horam | Jean needs an invitation
+8B | 2F00/P4 | Go to the Zen Zone | The tournament is there
+8E | 2F00/P6 | Win the tournament | In the Zen Zone
+8F | 2F00/P19 | Win the final fight | In the Zen Zone
+90 | 4000/Z3 | Go to the Blue Dragon Cave | North, down to the bottom
+91 | 2C00/P2 | Wake the Blue Dragon | Bottom of the cave
+92 | 3400/Z3 | Go to the Marius Zone | In the south
+93 | 2E01/Z2 | Enter Neo-Vane | They test your magic
+94 | 2E01/Z4 | Take the magic test | At the gate of Neo-Vane
+95+ | 3602/P4 | Find your friends | In the cave under Neo-Vane
+96+ | 3602/P5 | Find your friends | In the cave under Neo-Vane
+97 | 3605/P5 | Open the magic barrier | Bottom of the cave
+98 | 2E02/Z5 | Sneak into the Guild | Neo-Vane, first floor
+99 | 2E03/P1 | Face Borgan | Neo-Vane, second floor
+9A | 2301/P8 | Open the iron door | In the Zaback mine
+9B | 2809/Z3 | Reach the dragon's lair | Down through the cave
+9C | 2808/P1 | Wake the Black Dragon | Bottom of the cave
+9E | 2D03/P1 | Go to Mauri's house | In the village of Raculi
+9F | 2902 | Climb Serak Palace | Up to the 5th floor
+A0 | 2901/Z3 | Find Mauri | In the palace sanctum
+A1 | 2906 | Free Mauri | In the palace sanctum
+A2 | 2901 | Free Mauri | In the palace sanctum
+A4 | 2A0A/Z4 | Go to the Red Dragon Cave | Stop the lava on the way
+A5 | 2A00/P2 | Wake the Red Dragon | Bottom of the cave
+A6 | 3300 3301 0F00 0E01 | Return to the Destiny | Then fly to Pentagulia
+A7 | 3300/P8 0F00/P14=4005 | Talk to Lucia | On board the Destiny
+A8 | 3500 3501 3502 3F00 | Sail on with Lucia | On board the Destiny
+AC | 0700 | Go to the Blue Spire | In the Salyan Desert
+AD | 0605 | Go to the energy room | Inside the Blue Spire
+AE | 3101 3102 | Go back to Pentagulia | With the Destiny
+AF | 2401/Z3 | Go to the Goddess Tower | Behind the great shrine
+B0 | 2406/Z1 | Climb the Goddess Tower | Up to the 6th floor
+B1 | 2406/P2 | Talk to the Goddess | Top of the Goddess Tower
+B2 | 2406/P3 | Talk to Lucia | Top of the Goddess Tower
+B3 | 3101 3102 | Run to the dock | Leave Pentagulia
+B4 | 0A02 4F01 | Speak with your friends | On the Guild roof in Vane
+B5+ | 0A03/P49 | Find Ronfar | In the library of Vane
+B6+ | 1804/Z3 | Find Jean | In the Cave of Trial
+B7+ | 0A00/P47 | Find Lemina | Outside in Vane
+B8+ | 0A01/P9 4F00/P9 | Talk to Miria | In the Magic Guild
+B9+ | 0A02/P1 4F01/P1 | Find Leo | On the roof of the Guild
+BA | 0A02/Z6 4F01/Z6 | Go up to the roof | Top of the Magic Guild
+BB | 0A00 4400 | Stop Ghaleon | In front of the Guild
+BC | 3D00 | Fly to Zophar's fortress | Take the Destiny
+BD | 3C00/Z2 | Go into Zophar's Keep | The first hall
+BE | 4200/Z0 | Beat Zophar | Up through his tower
+BF | 0A00/Z33 | Look for Lucia | In Vane
+C0 | 4F01/P2 0A02/P2 | Go to Lucia | On the roof of the Guild
+C1 | 0A00/P40 4400/P38 | Talk to your friends | Outside in Vane
+C2 | 0303 0302 | Go home | In the desert
+C3+ | 2D03/Z3 | Fetch Ronfar | In Raculi, in Mauri's house
+C4+ | 1F09/Z17 | Fetch Jean | At the carnival
+C5+ | 4F00/P19 0A01/P19 | Fetch Lemina | In the Magic Guild of Vane
+C6+ | 2501/Z5 | Fetch Leo | Top of the Mystic Ruins
+C8+ | 0D02 | Find the left dragon eye | In the Dragon Ruins
+CA+ | 2706/P6 | Find the right dragon eye | In the Sunken Tower
+CC | 1700 | Open the Star Tower | In the Salyan Desert
+CD | 1708/Z3 | Climb the Star Tower | Up to the warp room
+D3 | 1708/P2 | Go to the crystal | In the warp room
