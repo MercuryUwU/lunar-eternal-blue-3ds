@@ -45,6 +45,10 @@ On the map page, touch the map for another size, and touch a person for gear, th
 - In puzzle dungeons, while the way on is still shut, the map shows no red dot, only the NEXT words.
 - Big battles can run a little slower than 4x.
 
+## Report a bug
+
+Open a [bug report](../../issues/new?template=bug_report.yml) with your 3DS model, the app version, `/3ds/LunarEternalBlue/log.txt` and a photo of the screen.
+
 ## Build
 
 You need devkitARM with libctru, citro2d and citro3d, and `bannertool` and `makerom` in the PATH.
@@ -64,7 +68,7 @@ expect the PC build in `/tmp/host` and saved moments that are not included.
 
 ## Credits and licences
 
-This project is MIT (see LICENSE); the parts below keep their own licences, and the game's art belongs to its owners.
+This project is MIT (see LICENSE); the parts below keep their own licences (texts in [licenses](licenses)), and the game's art belongs to its owners.
 
 - 3DS port and testing: [MercuryUwU](https://github.com/MercuryUwU)
 - [Musashi](https://github.com/kstenerud/Musashi) by Karl Stenerud (68000), `musashi/`
